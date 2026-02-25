@@ -144,10 +144,9 @@ class Program
         Console.WriteLine($"מספר תת-המערכים שסכומם {x} הוא: {count}");
 
         //RunExercise5
-        
-        int n = 10; // סך הכל ביצים
-        int t = 7;  // צעצועים
-        int s = 8;  // מדבקות
+        int n = 10; 
+        int t = 7;
+        int s = 8;
 
         int result5 = GetMinEggsToEnsureBoth(n, t, s);
 
